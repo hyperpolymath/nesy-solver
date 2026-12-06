@@ -33,8 +33,8 @@
 
 ## Banned Languages
 
-- No TypeScript (use AffineScript)
-- No Node.js / npm / bun (use Deno)
+- No TypeScript (use ReScript)
+- No Node.js / npm (use Bun first)
 - No Go (use Rust)
 - No Python (use Julia or Rust)
 

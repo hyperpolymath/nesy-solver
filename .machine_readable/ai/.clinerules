@@ -24,8 +24,8 @@
 # Rust: transmute (unless FFI with // SAFETY: comment)
 
 # BANNED LANGUAGES
-# TypeScript -> AffineScript
-# Node.js / npm / bun -> Deno
+# TypeScript -> ReScript
+# Node.js / npm / yarn / Deno -> Bun (Bun first)
 # Go -> Rust
 # Python -> Julia or Rust
 
