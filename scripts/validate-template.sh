@@ -190,9 +190,9 @@ log_info "Phase 4: Idris2 ABI and Zig FFI source files"
 echo ""
 
 # Idris2 ABI files
-check_file_exists "src/interface/abi/Types.idr" "Core type definitions"
-check_file_exists "src/interface/abi/Layout.idr" "Memory layout specifications"
-check_file_exists "src/interface/abi/Foreign.idr" "FFI foreign declarations"
+check_file_exists "src/interface/abi/Abi/Types.idr" "Core type definitions"
+check_file_exists "src/interface/abi/Abi/Layout.idr" "Memory layout specifications"
+check_file_exists "src/interface/abi/Abi/Foreign.idr" "FFI foreign declarations"
 
 # Zig FFI files
 check_file_exists "src/interface/ffi/build.zig" "Zig build configuration"
